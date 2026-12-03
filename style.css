@@ -1,0 +1,17 @@
+:root{--ink:#231A1E;--muted:#6E6268;--accent:#B4235A;--soft:#FAF3F0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Inter",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.brand{font-family:Georgia,"Playfair Display",serif;font-style:italic;font-size:28px;color:var(--accent);text-decoration:none}
+.lang a{color:var(--muted);font-weight:700;text-decoration:none;margin-left:12px}
+.lang a.on{color:var(--ink)}
+h1{font-family:Georgia,"Playfair Display",serif;font-size:34px;line-height:1.15;margin:0 0 6px}
+h2{font-size:19px;margin:30px 0 6px}
+p,li{color:#3d3338}
+.meta{color:var(--muted);font-size:14px;margin:0 0 24px}
+a{color:var(--accent)}
+nav.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px;padding-top:20px;border-top:1px solid #eee;font-size:14px}
+.card{background:var(--soft);border-radius:24px;padding:20px 22px;margin:20px 0}
+[lang]:not(html){display:none}
+body.en [lang=en],body.tr [lang=tr]{display:block}
