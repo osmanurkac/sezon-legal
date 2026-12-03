@@ -19,13 +19,13 @@ support_en = f"""<h1>Sezon support</h1><p class="meta">Colour season analysis, m
 <h2>Managing your subscription</h2><p>Open iPhone Settings → your name → Subscriptions → Sezon to change or cancel. Cancel at least 24 hours before the end of the current period to avoid renewal.</p>
 <h2>Restoring purchases</h2><p>In the app, go to Profile (or the subscription screen) and tap “Restore purchase”. Use the same Apple Account you purchased with.</p>
 <h2>Refunds</h2><p>Payments are processed by Apple. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
-<h2>Deleting your data</h2><p>In the app, go to Profile → “Delete my selfie and data”. This removes your photos and results from your device and asks our server to delete everything linked to your device.</p>"""
+<h2>Deleting your data</h2><p>In the app, go to Profile → “Delete my selfie and data”. This removes your photos and results from your device and deletes your invite records from our server.</p>"""
 support_tr = f"""<h1>Sezon destek</h1><p class="meta">Tek selfie ile renk sezonu analizi, makyaj ve saç rengi deneme.</p>
 <div class="card"><p><strong>İletişim:</strong> <a href="mailto:{MAIL}">{MAIL}</a><br>Genellikle 2 iş günü içinde yanıt veriyoruz.</p></div>
 <h2>Aboneliğini yönetmek</h2><p>iPhone Ayarlar → adın → Abonelikler → Sezon yolunu izle. Yenilenmemesi için dönem bitiminden en az 24 saat önce iptal et.</p>
 <h2>Satın alımları geri yüklemek</h2><p>Uygulamada Profil'e (ya da abonelik ekranına) git ve “Satın alımı geri yükle”ye dokun. Satın aldığın Apple hesabıyla giriş yapmış olmalısın.</p>
 <h2>İade</h2><p>Ödemeleri Apple alır. İade talebini <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden yapabilirsin.</p>
-<h2>Verilerini silmek</h2><p>Uygulamada Profil → “Selfie'mi ve verilerimi sil”. Fotoğrafların ve sonuçların cihazından silinir, sunucumuzdan da cihazına bağlı her şeyin silinmesi istenir.</p>"""
+<h2>Verilerini silmek</h2><p>Uygulamada Profil → “Selfie'mi ve verilerimi sil”. Fotoğrafların ve sonuçların cihazından, davet kayıtların sunucumuzdan silinir.</p>"""
 
 privacy_en = f"""<h1>Privacy Policy</h1><p class="meta">Last updated: {DATE_EN}</p>
 <p>Sezon (“we”) is an iPhone app that finds your colour season from a selfie and shows colours, makeup and hair colours on your own face. This policy explains what data the app uses and why. Contact: <a href="mailto:{MAIL}">{MAIL}</a>.</p>
@@ -39,7 +39,7 @@ privacy_en = f"""<h1>Privacy Policy</h1><p class="meta">Last updated: {DATE_EN}<
 <li>A random device identifier created by the app and your anonymous purchase ID (RevenueCat), used for usage limits, abuse prevention and invites.</li>
 <li>Usage counters (how many analyses or images were requested per day).</li>
 <li>Invites: if a friend opens your invite link, the first name they type (optional), the time, their IP address (to prevent abuse) and, when they join, their season name.</li></ul>
-<p>Deleting your data in Profile removes the records linked to your device from our server.</p>
+<p>Deleting your data in Profile removes your invite records from our server. Usage counters (a random ID and a number, no photos or personal details) are kept to prevent abuse of the free limits.</p>
 <h2>Purchases</h2><p>Subscriptions and the one-time report are processed by Apple. We use RevenueCat to check what you have purchased. RevenueCat receives an anonymous app user ID and purchase information, not your name or payment details. See <a href="https://www.revenuecat.com/privacy">RevenueCat’s privacy policy</a>.</p>
 <h2>Permissions</h2><ul><li><strong>Camera:</strong> taking your selfie and scanning colours in store. The scan runs on your device.</li>
 <li><strong>Photos:</strong> choosing a photo, and saving wallpapers or story cards when you ask.</li>
@@ -59,7 +59,7 @@ privacy_tr = f"""<h1>Gizlilik Politikası</h1><p class="meta">Son güncelleme: {
 <li>Uygulamanın oluşturduğu rastgele bir cihaz kimliği ve anonim satın alma kimliğin (RevenueCat): kullanım sınırları, kötüye kullanımı önleme ve davetler için.</li>
 <li>Kullanım sayaçları (günde kaç analiz ya da görsel istendiği).</li>
 <li>Davetler: bir arkadaşın davet linkini açarsa yazdığı ad (isteğe bağlı), zaman, IP adresi (kötüye kullanımı önlemek için) ve katıldığında sezonunun adı.</li></ul>
-<p>Profil'den verilerini sildiğinde cihazına bağlı kayıtlar sunucumuzdan da silinir.</p>
+<p>Profil'den verilerini sildiğinde davet kayıtların sunucumuzdan silinir. Kullanım sayaçları (rastgele bir kimlik ve bir sayı; fotoğraf ya da kişisel bilgi içermez) ücretsiz sınırların kötüye kullanılmasını önlemek için kalır.</p>
 <h2>Satın almalar</h2><p>Abonelikler ve tek seferlik rapor Apple üzerinden işlenir. Satın aldıklarını doğrulamak için RevenueCat kullanırız. RevenueCat'e anonim bir kullanıcı kimliği ve satın alma bilgisi gider; adın ya da ödeme bilgilerin gitmez. Ayrıntı: <a href="https://www.revenuecat.com/privacy">RevenueCat gizlilik politikası</a>.</p>
 <h2>İzinler</h2><ul><li><strong>Kamera:</strong> selfie çekmek ve mağazada renk taramak. Tarama cihazında yapılır.</li>
 <li><strong>Fotoğraflar:</strong> fotoğraf seçmek, istediğinde duvar kâğıdı ya da story kartı kaydetmek.</li>
